@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Service account credentials JSON
+google-service-account.json
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
